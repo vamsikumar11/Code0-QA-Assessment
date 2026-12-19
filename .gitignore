@@ -1,0 +1,11 @@
+*.env
+.env*
+*.pem
+*.key
+.sf/
+.vscode/
+~$*
+*.log
+*.ndjson
+Thumbs.db
+.DS_Store
