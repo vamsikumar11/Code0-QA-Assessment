@@ -1,10 +1,7 @@
-# Hold for completion
+# Review before submission
 
-- [x] Preserve prior evidence and record the configuration restoration.
-- [x] Separate the assessment from Flask and omit temporary fixtures.
-- [ ] Repeat blocked cases and complete the remaining tests, including workspace isolation, restart, recovery and comment handling.
-- [ ] Arrange a safe network interruption window before TC35-36. Capture redacted screenshots and recordings, including the probe retest.
-- [ ] Review all screenshots for personal details before publication and reconcile final counts.
-- [ ] Add the candidate name before sending. Email requires separate approval.
+Of 46 cases, 39 passed, 2 failed and 5 were blocked. Completed coverage was 89.1%. The pass rate among completed tests was 95.1%. Results combine default and temporary settings.
 
-- [x] Published the assessment on GitHub with approval and included the public URL in the draft.
+TC06 TC07 TC26 TC35 TC36. Default sandbox startup prevented baseline answers for TC06, TC07 and TC26. Windows refused the temporary firewall rule, so offline and reconnect behavior remain unverified.
+
+Review the public repository version before sending the draft. No email was sent.

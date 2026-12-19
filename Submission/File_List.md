@@ -1,8 +1,9 @@
-# Proposed files
+# Package contents
 
 - .gitignore
 - Evidence/Evidence_Index.xlsx
 - Evidence/Execution_Logs/Run26.md
+- Evidence/Execution_Logs/Run27.md
 - Evidence/Execution_Logs/Triage.md
 - Evidence/Response_Transcripts/Probe.md
 - Evidence/Run01.md
@@ -44,6 +45,7 @@
 - Reports/Environment_Setup_Report.pdf
 - Reports/Executive_Summary.pdf
 - Reports/Final_QA_Assessment_Report.pdf
+- Submission/File_List.md
 - Submission/Submission_Checklist.md
 - Submission/Submission_Email_Draft.md
 - Test_Documentation/AI_Response_Verification.xlsx
@@ -69,4 +71,3 @@
 - Test_Documentation/Run24.md
 - Test_Documentation/Scenario_Coverage_Matrix.xlsx
 - Test_Documentation/Test_Cases.xlsx
-- Submission/File_List.md

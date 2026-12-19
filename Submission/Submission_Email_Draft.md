@@ -1,15 +1,14 @@
-Subject: Code0 QA Testing Assignment – Interim Assessment
+Subject: CodeZero QA assessment – Flask repository
 
 Dear Hiring Team,
 
-I’m sharing my interim assessment of the Code0 VS Code extension using the public Flask repository. I focused on how accurately Code0 explains source code, traces requests across files and recognizes saved changes.
+I tested the CodeZero VS Code extension with Codex using the Flask repository. Of 46 planned tests, 39 passed, 2 failed and 5 were blocked by Windows sandbox or firewall restrictions. The pass rate was 95.1% across the 41 completed tests. Some tests required a temporary Codex setting, which I restored afterward.
 
-I attempted 29 of 46 planned tests. All 24 completed tests passed, including 19 that required a temporary Codex configuration. Five tests remain blocked, and 17 have yet to run. I haven’t confirmed any product defects.
+In two separate chats, CodeZero missed a Python file visible in the active workspace. I also observed a response continue after I selected Stop. I recommend repeating the cancellation test with a single chat open.
 
-The reports, test cases, coverage matrix, screenshots and retest notes are available on GitHub:
+The report, test register and supporting evidence are available on GitHub.
+
 https://github.com/vamsikumar11/Code0-QA-Assessment
 
-Thank you for reviewing my work. I’d be happy to discuss the findings and remaining checks.
-
 Best regards,
-[Candidate Name]
+Vamsi Kumar
